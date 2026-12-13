@@ -9,11 +9,18 @@ mathjax: true
 
 
 ## Viking1 Orbiter
+
+edr
+It observes Mars. The observation started at 1976-07-30 13:19:19Z.
+[Mars - https://pds-imaging.jpl.nasa.gov/tools/atDS4/data/edr/0040/e_0040_1_b_v_76_07_30_13_19_19_040a06.fits](https://pds-imaging.jpl.nasa.gov/tools/atlas/record?uri=atlas:pds4:vik:viking_orbiters:/PDS4/data/edr/0040/e_0040_1_b_v_76_07_30_13_19_19_040a06.fits)
+<img  alt="image" src="https://github.com/user-attachments/assets/ac750ea8-d240-4c4f-b008-7a2f704a5535" />
+
 [@DEPTofWAR](https://github.com/rashardiman/_virtiserv/blob/master/insight.md) NASA insight and phoenix the first try are companion units of MRO they should not be turned off simply for USGS use alone @usepa @whitehouse
 
 
 [e_0060_1_b_v_76_08_19_22_47_13_060a15.fits @nasa](https://pds-imaging.jpl.nasa.gov/tools/atlas/record?uri=atlas:pds4:vik:viking_orbiters:/PDS4/data/edr/0060/e_0060_1_b_v_76_08_19_22_47_13_060a15.fits)
-<img alt="image" src="https://github.com/user-attachments/assets/f3f2b731-d7c3-432f-a0d8-150a3c69b959" />
+<img  alt="image" src="https://github.com/user-attachments/assets/e4011b7d-654a-4d54-b9b9-ee30a674960b" />
+
 
 [It observes Mars. The observation started at 1976-08-19 22:47:13Z.](https://pds-imaging.jpl.nasa.gov/tools/atlas/record?uri=atlas:pds4:vik:viking_orbiters:/PDS4/data/edr/0060/e_0060_1_b_v_76_08_19_22_47_13_060a15.fits)
 <img   alt="image" src="https://github.com/user-attachments/assets/5dc6db9c-0ffd-4236-bb52-8f46ebd94da4" />
