@@ -10,7 +10,7 @@ mathjax: true
 
 <iframe src="https://archive.org/embed/Batman1943Chapter01TheElectricalBrain" width="560" height="384" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
 
-
+[rashardiman/gist:ef58d4c28f1f511491af23aa7c21ac07 @DEPTOFWAR @NASA @WHITEHOUSE](https://gist.github.com/rashardiman/ef58d4c28f1f511491af23aa7c21ac07)
 <img   alt="image" src="https://github.com/user-attachments/assets/5681eabc-b097-4e16-8a95-4a709fcfd264" />
 
 
