@@ -8,13 +8,14 @@ mathjax: true
 ---
 
 
+## Viking1 Orbiter
+@DEPTofWAR NASA insight and phoenix the first try are companion units of MRO they should not be turned off simply for USGS use alone @usepa @whitehouse
+[It observes Mars. The observation started at 1976-08-19 22:47:13Z.](https://pds-imaging.jpl.nasa.gov/tools/atlas/record?uri=atlas:pds4:vik:viking_orbiters:/PDS4/data/edr/0060/e_0060_1_b_v_76_08_19_22_47_13_060a15.fits)
+<img   alt="image" src="https://github.com/user-attachments/assets/5dc6db9c-0ffd-4236-bb52-8f46ebd94da4" />
+
+```
 <iframe src="https://archive.org/embed/Batman1943Chapter01TheElectricalBrain" width="560" height="384" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
-
-
-
-
-<iframe src="https://archive.org/embed/Batman1943Chapter01TheElectricalBrain" width="560" height="384" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
-
+```
 [rashardiman/gist:ef58d4c28f1f511491af23aa7c21ac07 @DEPTOFWAR @NASA @WHITEHOUSE](https://gist.github.com/rashardiman/ef58d4c28f1f511491af23aa7c21ac07)
 <img   alt="image" src="https://github.com/user-attachments/assets/5681eabc-b097-4e16-8a95-4a709fcfd264" />
 
