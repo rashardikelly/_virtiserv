@@ -10,7 +10,9 @@ mathjax: true
 
 <iframe src="https://archive.org/embed/Batman1943Chapter01TheElectricalBrain" width="560" height="384" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
 
+[  @la-county-isd @cityoflosangeles @deptofwar @nasa-jpl @nasa-pds  github.com/rashardiman/_virtiserv/blob/master/longbeachgov.txt](https://github.com/rashardiman/_virtiserv/blob/master/longbeachgov.txt)
 
+<script src="https://gist.github.com/rashardiman/ef58d4c28f1f511491af23aa7c21ac07.js"></script>
 
 [@nasa-jpl @naSA-PDS https://an.rsl.wustl.edu/su/Da8f9T7Ls](https://an.rsl.wustl.edu/su/Da8f9T7Ls) 
 THE SURFACE ACTIVITY OVERVIEW is super helpful! [link @cityoflosangeles](https://an.rsl.wustl.edu/su/Da8f9T7Ls) 
