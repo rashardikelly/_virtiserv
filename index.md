@@ -10,6 +10,28 @@ mathjax: true
 
 <iframe src="https://archive.org/embed/Batman1943Chapter01TheElectricalBrain" width="560" height="384" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
 
+
+
+
+<iframe src="https://archive.org/embed/Batman1943Chapter01TheElectricalBrain" width="560" height="384" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
+
+[rashardiman/gist:ef58d4c28f1f511491af23aa7c21ac07 @DEPTOFWAR @NASA @WHITEHOUSE](https://gist.github.com/rashardiman/ef58d4c28f1f511491af23aa7c21ac07)
+<img   alt="image" src="https://github.com/user-attachments/assets/5681eabc-b097-4e16-8a95-4a709fcfd264" />
+
+
+<img alt=" @la-county-isd @cityoflosangeles @deptofwar @nasa-jpl @nasa-pds  github.com/rashardiman/_virtiserv/blob/master/longbeachgov.txt @la-county-isd @cityoflosangeles @deptofwar @nasa-jpl @nasa-pds image" src="https://github.com/user-attachments/assets/a598f71c-fad5-4bbc-8c62-837d4f5ba590" />
+
+Mars 2003 - [archive.org/details/PLAN-PIA04591](https://archive.org/details/PLAN-PIA04591)
+by NASA/JPL/Malin Space Science Systems
+![@nasa-jpl Malin @nasa](https://ia902808.us.archive.org/18/items/PLAN-PIA04591/PIA04591.jpg)
+[  @la-county-isd @cityoflosangeles @deptofwar @nasa-jpl @nasa-pds  github.com/rashardiman/_virtiserv/blob/master/longbeachgov.txt](https://github.com/rashardiman/_virtiserv/blob/master/longbeachgov.txt)
+
+<script src="https://gist.github.com/rashardiman/ef58d4c28f1f511491af23aa7c21ac07.js"></script>
+
+[@nasa-jpl @naSA-PDS https://an.rsl.wustl.edu/su/Da8f9T7Ls](https://an.rsl.wustl.edu/su/Da8f9T7Ls) 
+THE SURFACE ACTIVITY OVERVIEW is super helpful! [link @cityoflosangeles](https://an.rsl.wustl.edu/su/Da8f9T7Ls) 
+
+
 [rashardiman/gist:ef58d4c28f1f511491af23aa7c21ac07 @DEPTOFWAR @NASA @WHITEHOUSE](https://gist.github.com/rashardiman/ef58d4c28f1f511491af23aa7c21ac07)
 <img   alt="image" src="https://github.com/user-attachments/assets/5681eabc-b097-4e16-8a95-4a709fcfd264" />
 
