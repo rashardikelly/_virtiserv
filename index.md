@@ -9,7 +9,12 @@ mathjax: true
 
 
 ## Viking1 Orbiter
-@DEPTofWAR NASA insight and phoenix the first try are companion units of MRO they should not be turned off simply for USGS use alone @usepa @whitehouse
+[@DEPTofWAR](https://github.com/rashardiman/_virtiserv/blob/master/insight.md) NASA insight and phoenix the first try are companion units of MRO they should not be turned off simply for USGS use alone @usepa @whitehouse
+
+
+[e_0060_1_b_v_76_08_19_22_47_13_060a15.fits @nasa](https://pds-imaging.jpl.nasa.gov/tools/atlas/record?uri=atlas:pds4:vik:viking_orbiters:/PDS4/data/edr/0060/e_0060_1_b_v_76_08_19_22_47_13_060a15.fits)
+<img alt="image" src="https://github.com/user-attachments/assets/f3f2b731-d7c3-432f-a0d8-150a3c69b959" />
+
 [It observes Mars. The observation started at 1976-08-19 22:47:13Z.](https://pds-imaging.jpl.nasa.gov/tools/atlas/record?uri=atlas:pds4:vik:viking_orbiters:/PDS4/data/edr/0060/e_0060_1_b_v_76_08_19_22_47_13_060a15.fits)
 <img   alt="image" src="https://github.com/user-attachments/assets/5dc6db9c-0ffd-4236-bb52-8f46ebd94da4" />
 
