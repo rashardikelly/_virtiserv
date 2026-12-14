@@ -7,6 +7,8 @@ mathjax: true
 
 ---
 
+## Jupiter
+![NASA's Juno Probes the Depths of Jupiter's Great Red Spot @blackgirlscode @cityoflosangeles ](https://d2pn8kiwq2w21t.cloudfront.net/images/imagesjuno201712112andy-home.width-768.gif)
 
 ## Viking1 Orbiter
 
@@ -25,9 +27,9 @@ It observes Mars. The observation started at 1976-07-30 13:19:19Z.
 [It observes Mars. The observation started at 1976-08-19 22:47:13Z.](https://pds-imaging.jpl.nasa.gov/tools/atlas/record?uri=atlas:pds4:vik:viking_orbiters:/PDS4/data/edr/0060/e_0060_1_b_v_76_08_19_22_47_13_060a15.fits)
 <img   alt="image" src="https://github.com/user-attachments/assets/5dc6db9c-0ffd-4236-bb52-8f46ebd94da4" />
 
-```
+
 <iframe src="https://archive.org/embed/Batman1943Chapter01TheElectricalBrain" width="560" height="384" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
-```
+
 [rashardiman/gist:ef58d4c28f1f511491af23aa7c21ac07 @DEPTOFWAR @NASA @WHITEHOUSE](https://gist.github.com/rashardiman/ef58d4c28f1f511491af23aa7c21ac07)
 <img   alt="image" src="https://github.com/user-attachments/assets/5681eabc-b097-4e16-8a95-4a709fcfd264" />
 
@@ -48,12 +50,10 @@ THE SURFACE ACTIVITY OVERVIEW is super helpful! [link @cityoflosangeles](https:/
 [rashardiman/gist:ef58d4c28f1f511491af23aa7c21ac07 @DEPTOFWAR @NASA @WHITEHOUSE](https://gist.github.com/rashardiman/ef58d4c28f1f511491af23aa7c21ac07)
 <img   alt="image" src="https://github.com/user-attachments/assets/5681eabc-b097-4e16-8a95-4a709fcfd264" />
 
+![NASA's Juno Probes the Depths of Jupiter's Great Red Spot](https://d2pn8kiwq2w21t.cloudfront.net/images/imagesjuno201712112andy-home.width-768.gif)
 
 <img alt=" @la-county-isd @cityoflosangeles @deptofwar @nasa-jpl @nasa-pds  github.com/rashardiman/_virtiserv/blob/master/longbeachgov.txt @la-county-isd @cityoflosangeles @deptofwar @nasa-jpl @nasa-pds image" src="https://github.com/user-attachments/assets/a598f71c-fad5-4bbc-8c62-837d4f5ba590" />
 
-[  @la-county-isd @cityoflosangeles @deptofwar @nasa-jpl @nasa-pds  github.com/rashardiman/_virtiserv/blob/master/longbeachgov.txt](https://github.com/rashardiman/_virtiserv/blob/master/longbeachgov.txt)
-
-<script src="https://gist.github.com/rashardiman/ef58d4c28f1f511491af23aa7c21ac07.js"></script>
 
 [@nasa-jpl @naSA-PDS https://an.rsl.wustl.edu/su/Da8f9T7Ls](https://an.rsl.wustl.edu/su/Da8f9T7Ls) 
 THE SURFACE ACTIVITY OVERVIEW is super helpful! [link @cityoflosangeles](https://an.rsl.wustl.edu/su/Da8f9T7Ls) 
