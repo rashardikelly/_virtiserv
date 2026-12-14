@@ -8,7 +8,9 @@ mathjax: true
 ---
 
 ## Jupiter
-![NASA's Juno Probes the Depths of Jupiter's Great Red Spot @blackgirlscode @cityoflosangeles ](https://d2pn8kiwq2w21t.cloudfront.net/images/imagesjuno201712112andy-home.width-768.gif)
+
+
+![@NASA Juno Probes the Depths of Jupite Great Red Spot @blackgirlscode @cityoflosangeles ](https://d2pn8kiwq2w21t.cloudfront.net/images/imagesjuno201712112andy-home.width-768.gif)
 
 ## Viking1 Orbiter
 
